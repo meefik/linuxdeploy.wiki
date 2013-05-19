@@ -1,1 +1,1 @@
-Welcome to the linuxdeploy wiki!
+Welcome to the linuxdeploy wiki! Please see [[Installing Debian]] for a tutorial on how to get started with Linux Deploy.
