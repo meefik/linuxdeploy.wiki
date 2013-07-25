@@ -1,0 +1,37 @@
+Через Linux Deploy под Android можно запустить дистрибутив <a href="http://www.bodhilinux.com/">Angstrom</a>.
+
+## Инструкция
+
+**1)** Создать образ системы (rootfs) в формате tar.gz на сайте [narcissus.angstrom-distribution.org](http://narcissus.angstrom-distribution.org/) и скопировать на карту памяти устройства.
+
+**2)** В приложении Linux Deploy создать новый профиль и в параметрах указать тип установки - файл, путь установки - путь к будущему образу (например, /mnt/sdcard/angstrom.img), размер образа - 500 (можно больше), имя пользователя - android, окружение рабочего стола - XTerm. Остальные параметры менять не нужно, новую установку или переконфигурацию запускать тоже не нужно.
+
+**3)** Подготовить образ и распаковать в него rootfs. Для этого достаточно выполнить из консоли Android (можно использовать ConnectBot, либо любой другой терминал):
+
+    linuxdeploy prepare
+    linuxdeploy mount
+    tar xzpf /mnt/sdcard/angstrom.tar.gz -O /data/local/linux/mnt
+
+Здесь /mnt/sdcard/angstrom.tar.gz путь к архиву rootfs, а /data/local/linux - директория рабочего окружения Linux Deploy.
+
+**4)** Выполнить базовую конфигурацию и установить необходимые пакеты. Для этого из консоли Android выполнить:
+
+    linuxdeploy generic
+    linuxdeploy shell "opkg update"
+    linuxdeploy shell "opkg install initscripts sysvinit sysvinit-pidof shadow bash \
+        localedef glibc-localedata-en-us glibc-localedata-ru-ru tzdata dropbear sudo \
+        xserver-xorg-xvfb x11vnc xinit xterm"
+
+**5)** Запустить SSH сервер:
+
+    linuxdeploy shell "/etc/init.d/dropbear start"
+
+Теперь можно подключиться по SSH, логин - android, пароль - changeme, порт 22.
+
+**6)** Запустить VNC сервер:
+
+    linuxdeploy shell
+    xinit /bin/su - android -c 'export DISPLAY=:0; ~/.vnc/xstartup' -- /usr/bin/Xvfb :0 -screen 0 800x400x16 -nolisten tcp -ac &
+    su - android -c 'x11vnc -forever -display :0 -wait 10' &
+
+Теперь можно подключиться по VNC, пароль - changeme, порт 5900.
