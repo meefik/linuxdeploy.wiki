@@ -1,4 +1,4 @@
-Через Linux Deploy под Android можно запустить дистрибутив <a href="http://www.bodhilinux.com/">Angstrom</a>.
+Через Linux Deploy под Android можно запустить дистрибутив <a href="http://ru.wikipedia.org/wiki/%C3%85ngstr%C3%B6m">Angstrom</a>.
 
 ## Инструкция
 
