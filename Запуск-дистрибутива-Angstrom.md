@@ -26,7 +26,9 @@
 
     linuxdeploy shell "/etc/init.d/dropbear start"
 
-Теперь можно подключиться по SSH, логин - android, пароль - changeme, порт 22.
+Теперь можно подключиться по SSH, логин - android, пароль - changeme, порт 22. Остановить SSH сервер:
+
+    linuxdeploy shell "/etc/init.d/dropbear stop"
 
 **6)** Запустить VNC сервер:
 
@@ -34,4 +36,6 @@
     xinit /bin/su - android -c 'export DISPLAY=:0; ~/.vnc/xstartup' -- /usr/bin/Xvfb :0 -screen 0 800x400x16 -nolisten tcp -ac &
     su - android -c 'x11vnc -forever -display :0 -wait 10' &
 
-Теперь можно подключиться по VNC, пароль - changeme, порт 5900.
+Теперь можно подключиться по VNC, пароль - changeme, порт 5900. Остановить VNC:
+
+    pkill -9 Xvfb
