@@ -36,6 +36,6 @@
     xinit /bin/su - android -c 'export DISPLAY=:0; ~/.vnc/xstartup' -- /usr/bin/Xvfb :0 -screen 0 800x400x16 -nolisten tcp -ac &
     su - android -c 'x11vnc -forever -display :0 -wait 10' &
 
-Теперь можно подключиться по VNC, пароль - changeme, порт 5900. Остановить VNC:
+Теперь можно подключиться по VNC, пароль - changeme, порт 5900. Остановить VNC сервер:
 
     pkill -9 Xvfb
