@@ -39,3 +39,39 @@
 Теперь можно подключиться по VNC, пароль - changeme, порт 5900. Остановить VNC сервер:
 
     pkill -9 Xvfb
+
+**7)** Настройка автоматического запуска/остановки SSH и VNC через Android-интерфейс Linux Deploy (кнопками СТАРТ/СТОП). Настройка SSH:
+
+    linuxdeploy shell "ln -s /etc/init.d/dropbear /etc/init.d/ssh"
+
+Настройка VNC:
+
+    linuxdeploy shell
+    cat << EOF > /usr/bin/vncserver
+    #!/bin/sh
+    VNC_DISPLAY=$1
+    shift
+    while true; do
+       case $1 in
+       -depth)
+          VNC_DEPTH=$2; shift 2; continue
+       ;;
+       -geometry)
+          VNC_GEOMETRY=$2; shift 2; continue
+       ;;
+       -dpi)
+          VNC_DPI=$2; shift 2; continue
+       ;;
+       *)
+          break
+       ;;
+       esac
+    done
+    if [ -n "$VNC_DISPLAY" ]; then
+       Xvfb :${VNC_DISPLAY} -screen 0 ${VNC_GEOMETRY}x${VNC_DEPTH} -dpi ${VNC_DPI} -nolisten tcp -ac &
+       x11vnc -forever -display :0 -wait 10 &
+    else
+       pkill -9 Xvfb
+    fi
+    EOF
+    chmod 755 /usr/bin/vncserver
