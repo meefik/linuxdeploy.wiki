@@ -49,6 +49,7 @@
     linuxdeploy shell
     cat << EOF > /usr/bin/vncserver
     #!/bin/sh
+    [ $# -eq 0 ] && exit 1
     VNC_DISPLAY=$1
     shift
     while true; do
