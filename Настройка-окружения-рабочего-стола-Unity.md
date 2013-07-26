@@ -15,9 +15,13 @@
     chmod 755 ~/.vnc
     echo "MPTcXfgXGiY=" | base64 -d > ~/.vnc/passwd
     chmod 600 ~/.vnc/passwd
-    echo 'XAUTHORITY=$HOME/.Xauthority' > ~/.vnc/xstartup
-    echo 'export XAUTHORITY' >> ~/.vnc/xstartup
-    echo 'gnome-session --session=ubuntu-2d &' >> ~/.vnc/xstartup
+    cat << EOF > ~/.vnc/xstartup
+    XAUTHORITY=\$HOME/.Xauthority
+    LANG=ru_RU.UTF-8
+    export XAUTHORITY LANG
+    echo \$\$ > /tmp/xsession.pid
+    gnome-session --session=ubuntu-2d
+    EOF
     chmod 755 ~/.vnc/xstartup
 
 После этих опрерация будет установлены VNC сервер и Unity, а также настроен автозапуск при старте VNC. Пароль к VNC будет: changeme
