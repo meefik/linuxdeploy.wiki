@@ -42,7 +42,7 @@
 
 **7)** Настройка автоматического запуска/остановки SSH и VNC через Android-интерфейс Linux Deploy (кнопками СТАРТ/СТОП). Настройка SSH:
 
-    linuxdeploy shell "ln -s /etc/init.d/dropbear /etc/init.d/ssh"
+    linuxdeploy shell "cp /etc/init.d/dropbear /etc/init.d/ssh"
 
 Настройка VNC:
 
