@@ -2,25 +2,19 @@
 
 ## Инструкция
 
-**1)** Создать образ системы (rootfs) в формате tar.gz на сайте [narcissus.angstrom-distribution.org](http://narcissus.angstrom-distribution.org/) и скопировать на карту памяти устройства.
+**1)** Создать образ системы (rootfs) в формате tar.gz на сайте [narcissus.angstrom-distribution.org](http://narcissus.angstrom-distribution.org/) и получить ссылку на архив.
 
-**2)** В приложении Linux Deploy создать новый профиль и в параметрах указать тип установки - файл, путь установки - путь к будущему образу (например, /mnt/sdcard/angstrom.img), размер образа - 100 (можно больше), имя пользователя - android, окружение рабочего стола - XTerm. Остальные параметры менять не нужно, новую установку или переконфигурацию запускать тоже не нужно.
+**2)** В приложении Linux Deploy создать новый профиль и в параметрах указать следующие параметры: Дистрибутив - Другой; URL-адрес зеркала - полученная ранее ссылка; Тип установки - Файл; Путь установки - путь к будущему образу (например, /mnt/sdcard/angstrom.img); Размер образа (МБ) - 100 (можно больше); Имя пользователя - android, Окружение рабочего стола - XTerm; Установить GUI - нет. Остальные параметры менять не нужно.
 
-**3)** Подготовить образ и распаковать в него rootfs. Для этого достаточно выполнить из консоли Android (можно использовать ConnectBot, либо любой другой терминал):
+**3)** Запустить установку через Параметры -> Установить. В результате должен быть создан файл образа диска на карте памяти и в него распакован архив rootfs.
 
-    linuxdeploy prepare
-    linuxdeploy mount
-    tar xzpf /mnt/sdcard/angstrom.tar.gz -O /data/local/linux/mnt
+**4)** Выполнить базовую конфигурацию и установить необходимые пакеты. Для этого из консоли Android выполнить (через программу ConnectBot или другой терминал):
 
-Здесь /mnt/sdcard/angstrom.tar.gz путь к архиву rootfs, а /data/local/linux - директория рабочего окружения Linux Deploy.
-
-**4)** Выполнить базовую конфигурацию и установить необходимые пакеты. Для этого из консоли Android выполнить:
-
-    linuxdeploy generic
     linuxdeploy shell "opkg update"
     linuxdeploy shell "opkg install initscripts sysvinit sysvinit-pidof shadow bash \
         localedef glibc-localedata-en-us glibc-localedata-ru-ru tzdata dropbear sudo \
         xserver-xorg-xvfb x11vnc xinit xterm"
+    linuxdeploy configure
 
 **5)** Запустить SSH сервер:
 
