@@ -67,7 +67,7 @@
        ;;
        esac
     done
-    if [ -n "$VNC_DISPLAY" ]; then
+    if [ -n "$VNC_DEPTH" -a -n "$VNC_GEOMETRY" -a -n "$VNC_DPI" ]; then
        Xvfb :${VNC_DISPLAY} -screen 0 ${VNC_GEOMETRY}x${VNC_DEPTH} -dpi ${VNC_DPI} -nolisten tcp -ac &
        x11vnc -forever -display :0 -wait 10 &
     else
