@@ -19,9 +19,13 @@ Linux Deploy поддерживает запуск дистрибутива <a h
 
 **6)** Настроить автозапуск окружения рабочего стола по VNC:
 
-    echo 'XAUTHORITY=$HOME/.Xauthority' > ~/.vnc/xstartup
-    echo 'export XAUTHORITY' >> ~/.vnc/xstartup
-    echo 'enlightenment_start &' >> ~/.vnc/xstartup
+    cat << EOF > ~/.vnc/xstartup
+    XAUTHORITY=\$HOME/.Xauthority
+    LANG=ru_RU.UTF-8
+    export XAUTHORITY LANG
+    echo \$\$ > /tmp/xsession.pid
+    enlightenment_start
+    EOF
     chmod 755 ~/.vnc/xstartup
 
 **7)** Перезапустить Linux через интерфейс программы. Подключиться по VNC, пароль - changeme
