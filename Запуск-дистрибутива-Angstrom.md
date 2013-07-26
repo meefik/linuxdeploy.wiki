@@ -76,6 +76,5 @@
     else
        pkill -9 Xvfb
     fi
-    exit 0
     EOF
     chmod 755 /usr/bin/vncserver
