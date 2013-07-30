@@ -22,4 +22,4 @@ Linux Deploy поддерживает запуск дистрибутива <a h
     chmod 755 ~/.vnc/xstartup
     sudo apt-get install openssh-server -yq
 
-**6)** Перезапустить Linux через интерфейс программы. Подключиться по VNC, пароль - changeme. Должен открыться рабочий стол среды E17. Также должен работать доступ по SSH, логин - android, пароль - changeme.
+**6)** Перезапустить Linux через интерфейс программы. Подключиться по VNC, пароль - changeme. Должен открыться рабочий стол среды [E17](http://ru.wikipedia.org/wiki/Enlightenment). Также должен работать доступ по SSH, логин - android, пароль - changeme.
