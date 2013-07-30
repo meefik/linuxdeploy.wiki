@@ -2,7 +2,7 @@ Linux Deploy поддерживает запуск дистрибутива <a h
 
 ## Инструкция
 
-**1)** Получить ссылку на rootfs архив <a href="http://www.bodhilinux.com/">Bodhi Linux</a>.
+**1)** Получить ссылку на <a href="http://sourceforge.net/projects/bodhilinux/files/ARMHF/rootfs/">rootfs архив Bodhi Linux</a>.
 
 **2)** В приложении Linux Deploy создать новый профиль и в параметрах указать следующее: Дистрибутив - RootFS; URL-адрес зеркала - полученная ранее ссылка (например, http://netcologne.dl.sourceforge.net/project/bodhilinux/ARMHF/rootfs/bodhi-rootfs-20130124.tar.gz); Тип установки - Файл; Путь установки - путь к будущему файлу образа (например, /mnt/sdcard/bodhi.img); Имя пользователя - android; Окружение рабочего стола - Другое, Установить GUI - Нет. Выполнить установку (Параметры -> Установить). На данном этапе создается новый образ системы в который распаковывается архив rootfs.
 
