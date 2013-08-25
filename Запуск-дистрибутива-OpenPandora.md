@@ -1,4 +1,4 @@
-Через Linux Deploy под Android можно запустить дистрибутив <a ref="http://www.openpandora.org/">Pandora</a>.
+Через Linux Deploy под Android можно запустить дистрибутив [OpenPandora](http://www.openpandora.org/).
 
 ## Инструкция
 
