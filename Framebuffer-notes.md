@@ -32,3 +32,7 @@ All the while, in another ssh session, you can look at /var/log/Xorg.0.log
 I also did "sudo -i", "chmod 666 /etc/X11/xorg.conf" so that I could edit that file as user android.  The xorg.conf can get overwritten/edited by Linux Deploy (maybe the "Reconfigure" button?).  Keep a backup if you edit it.
 
 TODO: Possibly removing the "# linux deploy" comments (e.g., from /dev/graphics/fb0) will prevent it from modifying them?
+
+### CyanogenMod
+
+Tested a bit on Cyanogen Mod instead of native firmware.  I think the "Stop, Pause, Don't Freeze" stuff worked better.  Must check again after upgrading to CyanogenMod 11.  Maybe kernel bugs for touchscreen will be fixed too! :)
