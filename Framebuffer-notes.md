@@ -35,4 +35,4 @@ TODO: Possibly removing the "# linux deploy" comments (e.g., from /dev/graphics/
 
 ### CyanogenMod
 
-Tested a bit on Cyanogen Mod instead of native firmware.  I think the "Stop, Pause, Don't Freeze" stuff worked better.  Must check again after upgrading to CyanogenMod 11.  Maybe kernel bugs for touchscreen will be fixed too! :)
+Tested a bit on Cyanogen Mod instead of native firmware.  I think the "Stop, Pause, Don't Freeze" stuff worked better.  ~~Must check again after upgrading to CyanogenMod 11.  Maybe kernel bugs for touchscreen will be fixed too! :)~~  Ok, running on CyanogenMod 11.  "Pause" for framebuffer works well (no need to reboot device after running X).  Touchscreen still broken.  Seems endemic as tested on my Nexus 5 too.  I filed bug for evdev [https://bugs.freedesktop.org/show_bug.cgi?id=80470].
