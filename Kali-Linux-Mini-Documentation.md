@@ -14,6 +14,7 @@ Okay. Here's  the tricky part. Your device is probably FAT32, and I don't think 
 
 You can find how you can do these by searching, or just by yourself.
 *Installation Type : File
+*File Type : Auto.
 *Choose folder to Ext2 partition point.(Menu button, Select status, you can see the point under AVAILABLE MOUNT POINTS)
 
 *Choose Desktop Environment, VNC, SSH Servers and X Server as additional packages. DO NOT CHOOSE Kali Components. NEVER!!
