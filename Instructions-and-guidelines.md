@@ -1,9 +1,9 @@
 Instructions and guidelines for Linux Deploy:
 
 * [[All instructions and guidelines|https://github.com/meefik/linuxdeploy/wiki/_pages]]
-* [[Developer blog|http://meefik.ru]]
+* [[Developer blog|http://meefik.ru/blog/categories/linuxdeploy/]]
 
 Инструкции и руководства по Linux Deploy:
 
 * [[Все инструкции и руководства|https://github.com/meefik/linuxdeploy/wiki/_pages]]
-* [[Блог разработчика|http://meefik.ru]]
+* [[Блог разработчика|http://meefik.ru/blog/categories/linuxdeploy/]]
