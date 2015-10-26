@@ -5,7 +5,7 @@ http://android-developers.blogspot.co.id/2015/06/an-update-on-eclipse-android-de
 And you cannot simply import the project into Android Studio as is.
 
 So instead of waiting for the author to migrate his project,
-here is the procedure to do it yourself.
+here is how to do it yourself.
 
 = Preparation
 
