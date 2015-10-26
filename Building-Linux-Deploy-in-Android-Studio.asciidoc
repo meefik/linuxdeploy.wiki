@@ -1,13 +1,15 @@
 *Linux Deploy* is the simplest way to install GNU/Linux distribution on Android device.
-Yet it is still written for Eclipse ADT, which is no longer supported by Google.
+Yet it is still written for Eclipse with ADT,
+whose support by Google is
+http://android-developers.blogspot.co.id/2015/06/an-update-on-eclipse-android-developer.html[ending].
 And you cannot simply import the project into Android Studio as is.
 
-So instead of waiting for the author to migrate the project into Android Studio,
-here is the procedure you might have been looking for.
+So instead of waiting for the author to migrate his project,
+here is the procedure to do it yourself.
 
 = Preparation
 
-By the end of following steps your workspace should resemble this tree:
+By the end of these preparation steps your workspace should resemble this tree:
 
 ----
 workspace/
@@ -36,7 +38,7 @@ git clone git://github.com/h6ah4i/mulsellistprefcompat.git
 
 = More preparation
 
-Before you import the project, get into `linuxdeploy` directory and edit some files, namely ...
+Before importing the project, get into `linuxdeploy` directory and edit some files, namely
 
 . `project.properties`
 +
@@ -56,13 +58,15 @@ android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectLi
 
 . `.classpath`
 +
-Comment out or just delete this line
+Comment out or just delete this line:
 +
 ----
 <classpathentry kind="src" path="/actionbarsherlock"/>
 ----
 
-. Create `gradle.properties`:
+. `gradle.properties`
++
+Create it with this content:
 +
 ----
 android.useDeprecatedNdk=true
