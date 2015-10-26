@@ -5,7 +5,7 @@ You cannot import the project as is into Android Studio.
 
 = Preparation
 
-By the end of preparation your workspace must resemble this tree:
+By the end of preparation steps your workspace must resemble this tree:
 
 ----
 workspace/
@@ -14,20 +14,20 @@ workspace/
 └── mulsellistprefcompat
 ----
 
-1. Clone `linuxdeploy` into your workspace:
-
+. Clone `linuxdeploy` into your workspace:
++
 ----
 git clone git://github.com/meefik/linuxdeploy.git
 ----
 
-2. Get `actionbarsherlock`
+. Get `actionbarsherlock`
 +
 ----
-git clone git://github.com/h6ah4i/mulsellistprefcompat
+git clone git://github.com/JakeWharton/ActionBarSherlock.git
 ----
 
-2. Get `mulsellistprefcompat`
+. Get `mulsellistprefcompat`
 +
 ----
-git clone git://github.com/h6ah4i/mulsellistprefcompat
+git clone git://github.com/h6ah4i/mulsellistprefcompat.git
 ----
