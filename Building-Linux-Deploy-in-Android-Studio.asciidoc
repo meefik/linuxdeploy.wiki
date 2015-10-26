@@ -14,19 +14,19 @@ workspace/
 └── mulsellistprefcompat
 ----
 
-. Clone `linuxdeploy` into your workspace:
+. Get *Linux Deploy* code into your workspace:
 +
 ----
 git clone git://github.com/meefik/linuxdeploy.git
 ----
 
-. Get `actionbarsherlock`
+. Get *ActionBarSherlock*:
 +
 ----
 git clone git://github.com/JakeWharton/ActionBarSherlock.git
 ----
 
-. Get `mulsellistprefcompat`
+. Get *MultiSelectListPreferenceCompat*:
 +
 ----
 git clone git://github.com/h6ah4i/mulsellistprefcompat.git
