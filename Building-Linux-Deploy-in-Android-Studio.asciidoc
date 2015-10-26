@@ -38,9 +38,10 @@ git clone git://github.com/h6ah4i/mulsellistprefcompat.git
 
 = More preparation
 
-Before importing the project, get into `linuxdeploy` directory and edit some files, namely
+Get into `linuxdeploy` directory.
 
-. `project.properties`
+[start=4]
+. Edit `project.properties`.
 +
 Change
 +
@@ -56,7 +57,7 @@ android.library.reference.1=../ActionBarSherlock/actionbarsherlock
 android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectListPreferenceCompat
 ----
 
-. `.classpath`
+. Edit `.classpath`.
 +
 Comment out or just delete this line:
 +
@@ -64,18 +65,18 @@ Comment out or just delete this line:
 <classpathentry kind="src" path="/actionbarsherlock"/>
 ----
 
-. `gradle.properties`
+= Import
+
+[start=6]
+. Open Android Studio, close any open project (if any), and choose *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab. Select `linuxdeploy` directory from your workspace, accept all prompts, and let it stops with
 +
-Create it with this content:
+____
+Error: NDK integration is deprecated in the current plugin.  Consider trying the new experimental plugin. For details, see http://tools.android.com/tech-docs/new-build-system/gradle-experimental.  Set "android.useDeprecatedNdk=true" in gradle.properties to continue using the current NDK integration.
+____
+
+. Follow the suggestion and create `gradle.properties` file inside your project directory (it's `yourworkspace/linuxdeploy1` if you accept all previous prompts):
 +
 ----
 android.useDeprecatedNdk=true
 ----
-
-= Let's start importing
-
-Open Android Studio, close any open project (if any), and choose *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab. Select `linuxdeploy` directory from your workspace, accept all prompts, and wait until it stops with
-
-----
-Error: NDK integration is deprecated in the current plugin.  Consider trying the new experimental plugin. For details, see http://tools.android.com/tech-docs/new-build-system/gradle-experimental.  Set "android.useDeprecatedNdk=true" in gradle.properties to continue using the current NDK integration.
-----
++ Edit `build.gradle` file inside `yourworkspace/linuxdeploy1/linuxDeploy`
