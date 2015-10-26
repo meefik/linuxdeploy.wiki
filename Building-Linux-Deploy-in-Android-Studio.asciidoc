@@ -71,3 +71,7 @@ Create it with this content:
 ----
 android.useDeprecatedNdk=true
 ----
+
+= Let's start importing
+
+Open Android Studio, close any open project (if any), and choose *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab. Then select `linuxdeploy` directory from your workspace, confirm all prompts, and let the
