@@ -1,8 +1,8 @@
 *Linux Deploy* is the simplest way to install GNU/Linux distribution on Android device.
-Yet it is still written for Eclipse with ADT,
+Yet the project is still written for Eclipse with ADT,
 whose support by Google is
 http://android-developers.blogspot.co.id/2015/06/an-update-on-eclipse-android-developer.html[ending].
-And you cannot simply import the project into Android Studio as is.
+And you cannot simply import and build it in Android Studio as is.
 
 So instead of waiting for the author to migrate his project,
 here is how to do it yourself.
@@ -12,7 +12,7 @@ here is how to do it yourself.
 By the end of these preparation steps your workspace should resemble this tree:
 
 ----
-workspace/
+yourworkspace/
 ├── ActionBarSherlock
 ├── linuxdeploy
 └── mulsellistprefcompat
@@ -74,4 +74,8 @@ android.useDeprecatedNdk=true
 
 = Let's start importing
 
-Open Android Studio, close any open project (if any), and choose *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab. Then select `linuxdeploy` directory from your workspace, confirm all prompts, and let the
+Open Android Studio, close any open project (if any), and choose *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab. Select `linuxdeploy` directory from your workspace, accept all prompts, and wait until it stops with
+
+----
+Error: NDK integration is deprecated in the current plugin.  Consider trying the new experimental plugin. For details, see http://tools.android.com/tech-docs/new-build-system/gradle-experimental.  Set "android.useDeprecatedNdk=true" in gradle.properties to continue using the current NDK integration.
+----
