@@ -32,12 +32,11 @@ git clone git://github.com/JakeWharton/ActionBarSherlock.git
 git clone git://github.com/h6ah4i/mulsellistprefcompat.git
 ----
 
-= Hold on
+= Hold on!
 
-Before you import the project
+Before you import the project, get into `linuxdeploy` directory and edit some files.
 
-. Edit `project.properties` file inside `linuxdeploy` directory.
-  Change
+. Edit `project.properties` file. Change
 +
 ----
 android.library.reference.1=../actionbarsherlock
@@ -51,11 +50,14 @@ android.library.reference.1=../ActionBarSherlock/actionbarsherlock
 android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectListPreferenceCompat
 ----
 
-. Edit `.classpath` file inside `linuxdeploy` directory.
-  Comment out or just delete this line
+. Edit `.classpath` file. Comment out or just delete this line
 +
 ----
 <classpathentry kind="src" path="/actionbarsherlock"/>
 ----
 
-. Create `gradle.properties` inside `linuxdeploy` directory
+. Create `gradle.properties`:
++
+----
+android.useDeprecatedNdk=true
+----
