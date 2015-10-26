@@ -5,7 +5,7 @@ You cannot import the project as is into Android Studio.
 
 = Get the code
 
-By the end of follwing steps your workspace should resemble this tree:
+By the end of following steps your workspace should resemble this tree:
 
 ----
 workspace/
@@ -14,7 +14,7 @@ workspace/
 └── mulsellistprefcompat
 ----
 
-. Get *Linux Deploy* code into your workspace:
+. Get *Linux Deploy*:
 +
 ----
 git clone git://github.com/meefik/linuxdeploy.git
@@ -34,9 +34,11 @@ git clone git://github.com/h6ah4i/mulsellistprefcompat.git
 
 = Hold on!
 
-Before you import the project, get into `linuxdeploy` directory and edit some files.
+Before you import the project, get into `linuxdeploy` directory and edit some files, namely ...
 
-. Edit `project.properties` file. Change
+. `project.properties`
++
+Change
 +
 ----
 android.library.reference.1=../actionbarsherlock
@@ -50,7 +52,9 @@ android.library.reference.1=../ActionBarSherlock/actionbarsherlock
 android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectListPreferenceCompat
 ----
 
-. Edit `.classpath` file. Comment out or just delete this line
+. `.classpath`
++
+Comment out or just delete this line
 +
 ----
 <classpathentry kind="src" path="/actionbarsherlock"/>
