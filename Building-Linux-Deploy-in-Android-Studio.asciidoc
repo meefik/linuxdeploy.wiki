@@ -3,9 +3,9 @@ Unfortunately, the project still written to build with Eclipse ADT, which unsupp
 You cannot import the project as is into Android Studio.
 
 
-= Preparation
+= Get the code
 
-By the end of preparation steps your workspace must resemble this tree:
+By the end of follwing steps your workspace should resemble this tree:
 
 ----
 workspace/
@@ -31,3 +31,31 @@ git clone git://github.com/JakeWharton/ActionBarSherlock.git
 ----
 git clone git://github.com/h6ah4i/mulsellistprefcompat.git
 ----
+
+= Hold on
+
+Before you import the project
+
+. Edit `project.properties` file inside `linuxdeploy` directory.
+  Change
++
+----
+android.library.reference.1=../actionbarsherlock
+android.library.reference.2=../MultiSelectListPreferenceCompat
+----
++
+into
++
+----
+android.library.reference.1=../ActionBarSherlock/actionbarsherlock
+android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectListPreferenceCompat
+----
+
+. Edit `.classpath` file inside `linuxdeploy` directory.
+  Comment out or just delete this line
++
+----
+<classpathentry kind="src" path="/actionbarsherlock"/>
+----
+
+. Create `gradle.properties` inside `linuxdeploy` directory
