@@ -2,7 +2,7 @@
 Yet the project is still written for Eclipse ADT,
 whose support from Google is
 http://android-developers.blogspot.co.id/2015/06/an-update-on-eclipse-android-developer.html[ending].
-And you cannot simply import and build it in Android Studio as is.
+And you cannot simply import and build it to and in Android Studio as is.
 
 So instead of waiting for the author to migrate his project,
 here is how to do it yourself.
