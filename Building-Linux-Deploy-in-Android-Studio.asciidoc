@@ -68,9 +68,9 @@ android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectLi
 Select `linuxdeploy` directory from your workspace, and give your import destination directory a good name (here: `yourworkspace/linuxdeploy1`).
 Select *Next* then *Finish*, and let it works a while until stops with
 +
-____
+----
 Error: NDK integration is deprecated in the current plugin.  Consider trying the new experimental plugin. For details, see http://tools.android.com/tech-docs/new-build-system/gradle-experimental.  Set "android.useDeprecatedNdk=true" in gradle.properties to continue using the current NDK integration.
-____
+----
 
 . Follow the suggestion and create `gradle.properties` file inside `yourworkspace/linuxdeploy1` directory, containing
 +
