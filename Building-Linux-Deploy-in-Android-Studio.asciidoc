@@ -105,15 +105,15 @@ dependencies {
 ----
 +
 Then select *Try Again* from the yellow Gradle tab in Android Studio.
-
++
 By the Gradle invocation has finished, your project is ready to build.
-
-= Note
-
-SDK Manager may require you to install some components, e.g. NDK.
-Follow whatever it tells you to.
 
 = Tested on
 
 * Android Studio 1.3.2
 * Ubuntu 12.04.03 LTS i386
+
+= Note
+
+SDK Manager may require you to install some components, e.g. NDK.
+Follow whatever it tells you to.
