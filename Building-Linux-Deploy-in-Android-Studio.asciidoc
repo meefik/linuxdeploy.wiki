@@ -41,9 +41,7 @@ git clone git://github.com/h6ah4i/mulsellistprefcompat.git
 Get into `linuxdeploy` directory.
 
 [start=4]
-. Edit `project.properties`.
-+
-Change
+. Edit `project.properties`. Change
 +
 ----
 android.library.reference.1=../actionbarsherlock
@@ -57,9 +55,7 @@ android.library.reference.1=../ActionBarSherlock/actionbarsherlock
 android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectListPreferenceCompat
 ----
 
-. Edit `.classpath`.
-+
-Comment out or just delete this line:
+. Edit `.classpath`. Comment out or just delete this line:
 +
 ----
 <classpathentry kind="src" path="/actionbarsherlock"/>
@@ -70,7 +66,7 @@ Comment out or just delete this line:
 [start=6]
 . Open Android Studio, close any open project (if any), and select *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab.
 Select `linuxdeploy` directory from your workspace, and give your import destination directory a good name, say `yourworkspace/linuxdeploy1`.
-Select *Next* then *Finish*, and let it stops with
+Select *Next* then *Finish*, and let it works a while until stops with
 +
 ____
 Error: NDK integration is deprecated in the current plugin.  Consider trying the new experimental plugin. For details, see http://tools.android.com/tech-docs/new-build-system/gradle-experimental.  Set "android.useDeprecatedNdk=true" in gradle.properties to continue using the current NDK integration.
@@ -109,3 +105,9 @@ dependencies {
 ----
 +
 Then select *Try Again* from the yellow Gradle tab in Android Studio.
+After Gradle invocation has finished, your project is ready to build.
+
+= Tested on
+
+* Android Studio 1.3.2
+* Ubuntu 12.04.03 LTS i386
