@@ -65,7 +65,7 @@ android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectLi
 
 [start=6]
 . Open Android Studio, close any open project (if any), and select *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab.
-Select `linuxdeploy` directory from your workspace, and give your import destination directory a good name, say `yourworkspace/linuxdeploy1`.
+Select `linuxdeploy` directory from your workspace, and give your import destination directory a good name (here: `yourworkspace/linuxdeploy1`).
 Select *Next* then *Finish*, and let it works a while until stops with
 +
 ____
