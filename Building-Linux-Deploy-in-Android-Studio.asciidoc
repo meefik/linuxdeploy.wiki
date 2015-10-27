@@ -104,7 +104,8 @@ dependencies {
 }
 ----
 +
-Then select *Try Again* from the yellow Gradle tab in Android Studio.
+//Then select *Try Again* from the yellow Gradle tab in Android Studio.
+Then select *Sync Project with Gradle Files* in Android Studio.
 +
 By the end of Gradle invocation, your project is ready to build.
 
