@@ -1,6 +1,6 @@
 *Linux Deploy* is the simplest way to install GNU/Linux distribution on Android device.
-Yet the project is still written for Eclipse with ADT,
-whose support by Google is
+Yet the project is still written for Eclipse ADT,
+whose support from Google is
 http://android-developers.blogspot.co.id/2015/06/an-update-on-eclipse-android-developer.html[ending].
 And you cannot simply import and build it in Android Studio as is.
 
@@ -68,9 +68,9 @@ Comment out or just delete this line:
 = Import
 
 [start=6]
-. Open Android Studio, close any open project (if any), and choose *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab.
+. Open Android Studio, close any open project (if any), and select *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab.
 Select `linuxdeploy` directory from your workspace, and give your import destination directory a good name, say `yourworkspace/linuxdeploy1`.
-Accept all next prompts till finish, and let it stops with
+Select *Next* then *Finish*, and let it stops with
 +
 ____
 Error: NDK integration is deprecated in the current plugin.  Consider trying the new experimental plugin. For details, see http://tools.android.com/tech-docs/new-build-system/gradle-experimental.  Set "android.useDeprecatedNdk=true" in gradle.properties to continue using the current NDK integration.
@@ -82,7 +82,7 @@ ____
 android.useDeprecatedNdk=true
 ----
 
-. Edit `build.gradle` file inside `yourworkspace/linuxdeploy1/linuxDeploy` to resemble this
+. Edit `build.gradle` file inside `yourworkspace/linuxdeploy1/linuxDeploy` to resemble this:
 +
 ----
 android {
@@ -107,3 +107,5 @@ dependencies {
     //compile 'com.android.support:support-v4:18.0.0'
 }
 ----
++
+Then select *Try Again* from the yellow Gradle tab in Android Studio.
