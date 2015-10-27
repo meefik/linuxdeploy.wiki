@@ -4,7 +4,7 @@ whose support from Google is
 http://android-developers.blogspot.co.id/2015/06/an-update-on-eclipse-android-developer.html[ending].
 And you cannot simply import and build it to and in Android Studio as is.
 
-So instead of waiting for the author to migrate his project,
+So instead of waiting for the author to migrate the project,
 here is how to do it yourself.
 
 = Preparation
@@ -64,7 +64,7 @@ android.library.reference.2=../mulsellistprefcompat/android-studio/MultiSelectLi
 = Import
 
 [start=6]
-. Open Android Studio, close any open project (if any), and select *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab.
+. Open Android Studio, close any open project, and select *Import project (Eclipse ADT, Gradle, etc.)* from *Quick Start* tab.
 Select `linuxdeploy` directory from your workspace, and give your import destination directory a good name (here: `yourworkspace/linuxdeploy1`).
 Select *Next* then *Finish*, and let it works a while until stops with
 +
@@ -107,7 +107,7 @@ dependencies {
 //Then select *Try Again* from the yellow Gradle tab in Android Studio.
 Then select *Sync Project with Gradle Files* in Android Studio.
 +
-By the end of Gradle invocation, your project is ready to build.
+By the end of Gradle invocation, your Linux Deploy is ready to build.
 
 = Tested on
 
