@@ -1,4 +1,4 @@
-Linux Deploy is the simplest and most stable way to install GNU/Linux distribution on Android device.
+Linux Deploy is the most simple and stable way to install GNU/Linux distribution on Android device.
 Yet the project is still written for Eclipse ADT,
 whose support from Google is
 http://android-developers.blogspot.co.id/2015/06/an-update-on-eclipse-android-developer.html[ending].
