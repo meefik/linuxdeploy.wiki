@@ -18,38 +18,49 @@ The best way to install Linux is to set a separate partition for it.
 
 >Contain method: chroot (proot didn't work for me)
 
-Distribution: Kali Linux
+>Distribution: Kali Linux
 
-Architecture: Armhf
+>Architecture: Armhf
 
-Distribution suite: Kali-rolling (It's better and newer)
+>Distribution suite: Kali-rolling (It's better and newer)
 
-Installation type: partition
+>Installation type: partition
 
-Installation Path: mmcblk1p2
+>Installation Path: mmcblk1p2
 (if you set like me it's ok...if not and set ext4 in first row at Aparted app then replace p2 with p1, they mean partition number)
 
-File system: ext4
+>File system: ext4
 
-Username: Android
+>Username: Android
 
-User Password: (needed for vnc only)
+>User Password: (needed for vnc only)
 
-Privileged user: root
+>Privileged user: root
 
-DNS: Automatic
-Localization: POSIX
-INIT: (if you know how to work with, enable it...otherwise it's not needed, leave disabled)
-MOUNTS: (Just like INIT)
-SSH: enable (leave settings unaffected)
-GUI: enable
-Graphics subsystem: VNC (It's better than others)
-GUI settings > Depth: 24Bit
-DPI: 75
-width: 1600 height: 900
+>DNS: Automatic
+
+>Localization: POSIX
+
+>INIT: (if you know how to work with, enable it...otherwise it's not needed, leave disabled)
+
+>MOUNTS: (Just like INIT)
+
+>SSH: enable (leave settings unaffected)
+
+>GUI: enable
+
+>Graphics subsystem: VNC (It's better than others)
+
+>GUI settings Depth: 24Bit
+
+>DPI: 75
+
+>width: 1600 height: 900
 (I set them at this numbers because nowdays 16:9 is a good aspect ratio and native with many monitors and also you won't encounter problems with programs that are a bit large, so I recommend changing it from the default value, that resolution is not compatible for some apps they go out of border :/ )
-VNC Options: (leave unaffected)
-Desktop environment: LXDE (what you desire, but that's my recommendation)
+
+>VNC Options: (leave unaffected)
+
+>Desktop environment: LXDE (what you desire, but that's my recommendation)
 
 8_now head back and click the three dot menu and tap on install and wait until installation finishes
 
