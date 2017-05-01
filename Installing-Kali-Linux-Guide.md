@@ -66,5 +66,13 @@ The best way to install Linux is to set a separate partition for it.
 
 9_now connect with 127.0.0.1 with your password in vnc viewer app (recommend com.realvnc.viewer.android)
 
+
+----------
+TROUBLESHOOTING:
+1_Some packages cannot be retrieved/validated and get error/ignored, and thus Linux installed incomplete.
+
+>-check your Internet connection and make sure it is stable and fast
+
+
 Hope this helps
 Good luck and farewell---
