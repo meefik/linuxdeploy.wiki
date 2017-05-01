@@ -81,6 +81,12 @@ Install (Orbot) and go into options and enable (transparent proxy) and start the
 
 >-Just hit the stop button again after the first stop command finished and try it again until you get (the container is not mounted)
 
+### 3_applications won't start by normally clicking on their icon
+
+>-Some applications require SU permission and some even don't respond if not in SU mode (for example synaptic package manager or Zenmap)  
+
+>-Open a terminal and write "sudo" and type the application command (for example "synaptic")
+It should run now.
 
 Hope this helps
 Good luck and farewell---
