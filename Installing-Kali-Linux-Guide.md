@@ -69,10 +69,12 @@ The best way to install Linux is to set a separate partition for it.
 
 ----------
 TROUBLESHOOTING:
-1_Some packages cannot be retrieved/validated and get error/ignored, and thus Linux installed incomplete.
+
+### 1_Some packages cannot be retrieved/validated and get error/ignored, and thus Linux installed incomplete.
 
 >-check your Internet connection and make sure it is stable and fast
 
+-Some packages are restricted or filtered (503), try this 
 
 Hope this helps
 Good luck and farewell---
