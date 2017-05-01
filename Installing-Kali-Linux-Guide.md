@@ -74,7 +74,13 @@ TROUBLESHOOTING:
 
 >-check your Internet connection and make sure it is stable and fast
 
--Some packages are restricted or filtered (503), try this 
+>-Some packages are restricted or filtered (503), try this method:
+Install (Orbot) and go into options and enable (transparent proxy) and then start the installation
+
+### 2_Linux fails to stop/unmount some items or Linux is still running after I hit stop button
+
+>-Just hit the stop button again after the first stop command finished and try it again until you get (the container is not mounted)
+
 
 Hope this helps
 Good luck and farewell---
