@@ -17,16 +17,26 @@ The best way to install Linux is to set a separate partition for it.
 7_head back and click on download icon and set options like this:
 
 >Contain method: chroot (proot didn't work for me)
+
 Distribution: Kali Linux
+
 Architecture: Armhf
+
 Distribution suite: Kali-rolling (It's better and newer)
+
 Installation type: partition
+
 Installation Path: mmcblk1p2
 (if you set like me it's ok...if not and set ext4 in first row at Aparted app then replace p2 with p1, they mean partition number)
+
 File system: ext4
+
 Username: Android
+
 User Password: (needed for vnc only)
+
 Privileged user: root
+
 DNS: Automatic
 Localization: POSIX
 INIT: (if you know how to work with, enable it...otherwise it's not needed, leave disabled)
