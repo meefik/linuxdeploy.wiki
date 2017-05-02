@@ -68,7 +68,7 @@ The best way to install Linux is to set a separate partition for it.
 
 
 ----------
-TROUBLESHOOTING:
+# TROUBLESHOOTING:
 
 ### 1_Some packages cannot be retrieved/validated and get error/ignored, and thus Linux installed incomplete.
 
