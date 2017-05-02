@@ -1,4 +1,7 @@
-The best way to install Linux is to set a separate partition for it.
+# Installing
+
+
+### The best way to install Linux is to set a separate partition for it.
 
 
 1_Insert your ram (atleast 16GB preferred class 10)
@@ -82,7 +85,7 @@ https://ibb.co/hcuSD5
 
 
 ----------
-# TROUBLESHOOTING:
+# TROUBLESHOOTING
 
 ### 1_Some packages cannot be retrieved/validated and get error/ignored, and thus Linux installed incomplete.
 
