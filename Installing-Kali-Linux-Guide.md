@@ -110,6 +110,10 @@ It should run now.
 
 >-remember to choose "use as a portable storage" so that the android won't reformat the SD card again back to it's default.
 
+### 5_the mouse cursor icon is replaced by an (X) mark
+
+>-Open the menu (start button at windows) and go to perfences and click on "customize look and feel",  it should be fixed.
+
 Hope this helps
 Good luck and farewell---
 
