@@ -64,7 +64,7 @@ The best way to install Linux is to set a separate partition for it.
 
 8_now head back and click the three dot menu and tap on install and wait until installation finishes
 
-9_now connect with 127.0.0.1 with your password in vnc viewer app (recommend com.realvnc.viewer.android)
+9_now connect to 127.0.0.1 with your password in vnc viewer app (recommend com.realvnc.viewer.android)
 
 
 ----------
