@@ -156,7 +156,7 @@ It should run now.
 
 >-RAM: Installs the Linux in your RAM. Remember you need a lot ram this way and I don't know if it's a good idea or not cuz I didn't tried it, sure it would be super fast, but, RAM is a temporary place for files...
 
-### 5_File system: wich should I select?
+### 5_File system: wich one should I select?
 
 >- I recommend "ext4" as it's better and newer. read more here: http://www.thegeekstuff.com/2011/05/Ext2-Ext3-Ext4/
 
