@@ -90,6 +90,8 @@ It should run now.
 
 ### 4_after formatting is done, my SD card is corrupt.
 
+>-Try making the "fat32" partition at first.
+
 >-eject SD card and inset it again, it should be known as a normal SD card now.
 
 >-remember to choose "use as a portable storage" so that the android won't reformat the SD card again back to it's default.
