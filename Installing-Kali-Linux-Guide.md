@@ -88,6 +88,12 @@ Install (Orbot) and go into options and enable (transparent proxy) and start the
 >-Open a terminal and write "sudo" and type the application command (for example "synaptic")
 It should run now.
 
+### 4_after formatting is done, my SD card is corrupt.
+
+>-eject SD card and inset it again, it should be known as a normal SD card now.
+
+>-remember to choose "use as a portable storage" so that the android won't reformat the SD card again back to it's default.
+
 Hope this helps
 Good luck and farewell---
 
