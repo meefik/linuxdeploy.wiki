@@ -11,16 +11,23 @@ The best way to install Linux is to set a separate partition for it.
 4_then go into the Linux deploy, swipe right and go into settings
 
 5_enable (lock screen), (wake lock), (CLI), (TELNET), (Localhost)
+
 https://ibb.co/i2Ajt5
+
 https://ibb.co/ex6URQ
 
 6_tap REMOVE ENV and UPDATE ENV
 
 7_head back and click on download icon and set options like this:
+
 https://ibb.co/hq1URQ
+
 https://ibb.co/iDMURQ
+
 https://ibb.co/gLww6Q
+
 https://ibb.co/m6Csfk
+
 https://ibb.co/hcuSD5
 
 >Contain method: chroot (proot didn't work for me)
