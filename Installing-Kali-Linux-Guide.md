@@ -12,6 +12,8 @@ The best way to install Linux is to set a separate partition for it.
 
 5_enable (lock screen), (wake lock), (CLI), (TELNET), (Localhost)
 
+https://ibb.co/i2Ajt5
+
 6_tap REMOVE ENV and UPDATE ENV
 
 7_head back and click on download icon and set options like this:
