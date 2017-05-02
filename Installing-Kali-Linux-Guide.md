@@ -163,6 +163,9 @@ It should run now.
 
 >- I recommend "ext4" as it's better and newer. read more here: http://www.thegeekstuff.com/2011/05/Ext2-Ext3-Ext4/
 
+### 6_Desktop environment: wich one should I select?
+
+>- I recommend LXDE because it's faster than lighter, but it's all what you desire and like.read more here: http://www.makeuseof.com/tag/best-lean-linux-desktop-environment-lxde-vs-xfce-vs-mate/
 
 Hope this helps
 Good luck and farewell---
