@@ -26,7 +26,7 @@ The best way to install Linux is to set a separate partition for it.
 
 >Installation type: partition
 
->Installation Path: mmcblk1p2
+>Installation Path: /dev/block/mmcblk1p2
 (if you set like me it's ok...if not and set ext4 in first row at Aparted app then replace p2 with p1, they mean partition number)
 
 >File system: ext4
