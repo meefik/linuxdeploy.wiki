@@ -122,7 +122,7 @@ It should run now.
 
 >-proot is same as chroot but without the need of root access, however proot didn't worked for me so if you have root, just use the chroot then.
 
-### 2_Architecture: wich one should I use?
+### 2_Architecture: wich one should I select?
 
 >-go to gsmarena.com and search your phone model and look for its cpu Architecture and select yours.
 
@@ -135,6 +135,14 @@ It should run now.
 >-i386: for 32Bit devices with Intel or AMD CPU.
 
 >AMD64: for 64Bit devices with Intel or AMD CPU.
+
+### 3_Distribution suite: wich one should I select?
+
+>-If they are numbers, then higher is better and more stable
+
+>-If they are names, go to the distribution website and see what's their latest build codename and choose that.
+
+>-for example: Kali Linux new build name is "Kali-rolling" and Ubuntu new build name that is available in the app is "yakkety".
 
 Hope this helps
 Good luck and farewell---
