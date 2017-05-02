@@ -144,6 +144,18 @@ It should run now.
 
 >-for example: Kali Linux new build name is "Kali-rolling" and Ubuntu new build name that is available in the app is "yakkety".
 
+### 4_installation type: wich one should I select?
+
+>-I recommend installing as "partition" with the guide I provided above however I describe the others below
+
+>-FILE: Installs the Linux in an "image" file with ".Img" extention. Remember that fat32 SD cards won't allow a single file to be more than 4GB so that's the limit, unless you reformat your SD card to "exfat" if your phone supports.
+
+>-Directory: installs Linux in a directory. Just like how you install applications on Windows. Remember fat32 SD card won't allow a file path to be more than 260 characters so consider a short folder name in the root of your SD card
+
+>-Partition: installs Linux in a separate partition, away from being touched by Android system. Android can't mount ext4 as now and this way you can be sure that your Linux is free of any harm of Android and it's in an isolated place out of reach for Android. I recommend this way cuz some "Booster/cleaner" apps may delete Linux files cuz they thing that files are remains or residual files or temp files if you try installing as file or directory.
+
+>-RAM: Installs the Linux in your RAM. Remember you need a lot ram this way and I don't know if it's a good idea or not cuz I didn't tried it, sure it would be super fast, but, RAM is a temporary place for files...
+
 Hope this helps
 Good luck and farewell---
 
