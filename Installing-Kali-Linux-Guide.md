@@ -114,6 +114,28 @@ It should run now.
 
 >-Open the menu (start button at windows) and go to perfences and click on "customize look and feel",  it should be fixed.
 
+----------
+
+# FAQ
+
+### 1_Contain method: Proot or chroot?
+
+>-proot is same as chroot but without the need of root access, however proot didn't worked for me so if you have root, just use the chroot then.
+
+### 2_Architecture: wich one should I use?
+
+>-go to gsmarena.com and search your phone model and look for its cpu Architecture and select yours.
+
+>-ARMEL: for 32Bit devices at Armv4 
+
+>-ARMHF: for 32Bit devices at Armv7 or higher.
+
+>-ARM64: for 64Bit devices with Arm chipset.
+
+>-i386: for 32Bit devices with Intel or AMD CPU.
+
+>AMD64: for 64Bit devices with Intel or AMD CPU.
+
 Hope this helps
 Good luck and farewell---
 
