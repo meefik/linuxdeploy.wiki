@@ -167,6 +167,13 @@ It should run now.
 
 >- I recommend LXDE because it's faster than lighter, but it's all what you desire and like.read more here: http://www.makeuseof.com/tag/best-lean-linux-desktop-environment-lxde-vs-xfce-vs-mate/
 
+### 7_Why WiFi pen-testing applications won't work? (aircrack-ng, fern, reaver etc...)
+
+>-These applications need to set WiFi driver on a special mode called "monitor" mode so that they can do debugging and thus allows them to do anything.
+However mobile device manufacturs usually don't put support for "monitor" mode in their WiFi modules and that's why they don't work.
+Check out this app, maybe your phone has "monitor" mode:
+https://play.google.com/store/apps/details?id=net.maxters.droid.airmon&hl=en&referrer=utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_term%3Dairmon&pcampaignid=APPU_1_qEILWb6MGIaqU5zwm6AL
+
 Hope this helps
 Good luck and farewell---
 
