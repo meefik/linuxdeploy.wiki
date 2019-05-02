@@ -85,10 +85,11 @@ The keys can then be handled in applications in the normal way. For example, I n
 ```
 ___________________________________________________________________
 
-Thanks for your post above. How is your progress on?
+Thanks for your post above. How is your progress going?
 
 Would love to find an active Linux Deploy forum.. 
 I only found this old one.
 https://forum.xda-developers.com/android/software/guide-install-linux-os-alongside-t3726844
 
+__________________________________________________________________
 
