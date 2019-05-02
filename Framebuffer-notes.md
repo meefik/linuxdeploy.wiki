@@ -84,8 +84,10 @@ The keys can then be handled in applications in the normal way. For example, I n
 <keybind key="XF86AudioRaiseVolume"><action name="ToggleFullscreen"></action></keybind>
 ```
 ___________________________________________________________________
-
-Thanks for your post above. How is your progress going?
+Also using Note 8 / Nougat custom Rom-
+Thanks for your post above. Useful stuff above..
+ How is your progress going?
+Anyone get Audio working?
 
 Would love to find an active Linux Deploy forum.. 
 I only found this old one.
