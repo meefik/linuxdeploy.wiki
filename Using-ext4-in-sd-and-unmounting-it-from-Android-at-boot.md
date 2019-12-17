@@ -1,4 +1,4 @@
-[Here](https://github.com/meefik/linuxdeploy/wiki/Installing-Kali-Linux-Guide) there is a great suggestion that lets you format a sd card with ext4 and install the whole linux on that sd card.
+[Here](https://github.com/meefik/linuxdeploy/wiki/Installing-Kali-Linux-Guide) there is a great suggestion that lets you format an sd card with ext4 and install the whole Linux on that sd card.
 
 However, this is not true in Android 7.1.2 that I'm using: 
 > Android can't mount ext4 as now and this way you can be sure that your Linux is free of any harm of Android and it's in an isolated place out of reach for Android.
