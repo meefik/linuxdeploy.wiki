@@ -40,4 +40,5 @@ The `/storage/5be2aa01-4744-4d10-be5e-963bc5e4914d` and `/mnt/media_rw/5be2aa01-
 
 In my system this is a sure way to get it to start without manually unmounting the partition in Android storage settings. If you set Autostart in Linuxdeploy settings, your Linux installation will start by itself after the phone boots.
 
-I hope this helps someone. I have a crappy old Android phone that will soon be powering my home automation needs thanks to this.
+I hope this helps someone. I have a crappy old Android phone that will soon be powering my home automation needs thanks to this. If your Linux installation is nonresponsive to network requests, [add a service that pings outside frequently](https://github.com/meefik/linuxdeploy/wiki/Keeping-Linuxdeploy-responsive-by-constant-pings-from-the-inside). 
+
