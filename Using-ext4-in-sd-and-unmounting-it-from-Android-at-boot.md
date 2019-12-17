@@ -36,7 +36,7 @@ I overcame this problem by editing cli.sh of linuxdeploy as below:
 
 You can find this cli.sh in the current directory when you telnet into Linuxdeploy. This is what's executed when you press start. You can edit it using vi.
 
-The `/storage/5be2aa01-4744-4d10-be5e-963bc5e4914d` and `/mnt/media_rw/5be2aa01-4744-4d10-be5e-963bc5e4914d` are what I see next to my ext4 partition when I type `df -h`. When you first reboot, they stay busy for a while and can't be unmounted. That's why this script tries to unmount them until it actually can. I found that you have to mount the two separately sometimes, which is why I have the two of them here. 
+The `/storage/5be2aa01-4744-4d10-be5e-963bc5e4914d` and `/mnt/media_rw/5be2aa01-4744-4d10-be5e-963bc5e4914d` are what I see next to my ext4 partition when I type `df -h`. When you first reboot, they stay busy for a while and can't be unmounted. That's why this script tries to unmount them until it actually can. I found that you have to umount the two separately sometimes, which is why I have the two of them here. 
 
 In my system this is a sure way to get it to start without manually unmounting the partition in Android storage settings. If you set Autostart in Linuxdeploy settings, your Linux installation will start by itself after the phone boots.
 
