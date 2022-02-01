@@ -1,0 +1,1 @@
+http://your_computer:3142/XXXX where XXXX is one of armdebian, armubuntu, or armkali
