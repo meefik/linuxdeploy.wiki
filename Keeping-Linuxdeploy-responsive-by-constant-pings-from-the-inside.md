@@ -1,4 +1,7 @@
 I wanted to keep my Linuxdeploy instance's wifi on all the time, so that it is responsive to network requests. Based on the discussion [here](https://github.com/termux/termux-packages/issues/491#issuecomment-374265167), I created an init script to place in my Linux installation that will ping the local gateway every half a second. 
+
+***
+
 Thank you Gazihan Alankus for the initial write up. On my HTC One Mini 2 the whole system froze after a while. I figured out it's the deep-sleep engergy save mode of Android. It can be disabled by doing  unchroot echo "Debian" > /sys/power/wake_lock . Probably a overkill to do this every 500ms, from docu I think only once would be sufficient. But hey it works... so I'll leave it here hoping it helps someone. B
 
 Create `/etc/init.d/pingwoke` and place the following in it:
