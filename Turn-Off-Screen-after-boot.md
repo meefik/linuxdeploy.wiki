@@ -16,4 +16,7 @@ unchroot sendevent /dev/input/event0 0 0 0
 unchroot sendevent /dev/input/event0 1 116 0
 unchroot sendevent /dev/input/event0 0 0 0
 
---> screen goes off :-)
+--> screen goes off, but also after a while devices cant traceroute to the android linux machine / or ping any more.
+
+Better way seams 
+unchroot echo 0 > /sys/class/leds/lcd-backlight/brightness
